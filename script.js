@@ -82,35 +82,67 @@ console.log(
 
 
 
-numbers =[1,2,3];
-const squares = numbers.map(function(x){
-    return x*x;
-});
+//numbers =[1,2,3];
+//const squares = numbers.map(function(x){
+    //return x*x;
+//});
 
-console.log("squares:",squares);
+//console.log("squares:",squares);
 
-const names= ["adam","anna","steve"];
-const titles = names.map(function(name){
-    return '<h1>$(name)</h1>';
-});
+//const names= ["adam","anna","steve"];
+//const titles = names.map(function(name){
+    //return '<h1>$(name)</h1>';
+//});
 
-console.log(titles);
-
-
+//console.log(titles);
 
 
-results = products.map(function(p){
-    return'<div>'
-    <h2>${p.name}</h2>,
-    <h2>${p.price.toFixed}</h2>,
-    <p>${p.category}</p>
-    </div>
-    ';'
-});
 
 
-console.log("product catalog:",result);
+//results = products.map(function(p){
+   // return'<div>'
+    //<h2>${p.name}</h2>,
+    //<h2>${p.price.toFixed}</h2>,
+    //<p>${p.category}</p>
+   // </div>
+    //';'
+//});
 
+
+//console.log("product catalog:",result);
+
+
+
+
+
+
+
+//factory function
+function creatEmployee(name,salary,socialSecurityNumber){
+  return{
+    id:new Date(),
+    name,
+    salary,
+    socialSecurityNumber,
+  };
+}
+
+const e = creatEmployee("ahmed",1000,7895);
+console.log("created Employee:",e);
+
+
+//constructor function
+
+function Employee(name,salary, socialSecurityNumber){
+  this.id = new Date();
+  this.name = name;
+  this.salary = salary;
+  this.socialSecurityNumber = socialSecurityNumber;
+}
+
+const e2 = new Employee("mahmoud",7000,7000)
+
+console.log("constructed Employee:",e2);;
 
 
 
